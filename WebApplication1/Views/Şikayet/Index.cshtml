@@ -1,0 +1,37 @@
+﻿@model List<WebApplication1.Models.Şikayet>
+
+<div class="form-kutusu" style="background-color: #ffffff; color: black; padding: 20px; border-radius: 10px; margin-top: 20px; max-width: 1000px; margin: 40px auto; text-align: left;">
+    <h2>Şikayet Listesi</h2>
+
+    <div class="tablo-kaydirici">
+        <table class="ilk-tablo">
+            <thead>
+                <tr>
+                    <th>Şikayet Numarası</th>
+                    <th>Şikayet Bildirim Şekli</th>
+                    <th>Müşteri ID</th>
+                    <th>Şikayet Tanımı</th>
+                    <th>Ürün Adı</th>
+                    <th>İnceleme Sonuç</th>
+                    <th>Şikayet Sonuç</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var sikayet in Model)
+                {
+                    <tr>
+                        <td>@sikayet.SIKAYET_NUMARASI</td>
+                        <td>@sikayet.SIKAYET_BILDIRIM_SEKLI</td>
+                        <td>@sikayet.MUSTERI_ID</td>
+                        <td>@sikayet.SIKAYET_TANIMI</td>
+                        <td>@sikayet.URUN_ADI</td>
+                        <td>@sikayet.INCELEME_SONUC_KOKNEDEN</td>
+                        <td>@sikayet.SIKAYET_SONUC</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <a href="/Şikayet/Ekle" class="ekle-butonu">+ Şikayet Ekle</a>
+</div>

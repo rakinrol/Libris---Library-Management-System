@@ -1,0 +1,196 @@
+﻿<div class="profil-ekrani">
+    <div class="profil-konteyner">
+
+        <!-- SOL PANEL: KULLANICI BİLGİLERİ -->
+        <div class="profil-sol">
+            <div class="profil-kapak"></div>
+            <div class="profil-foto-wrapper">
+                <div class="profil-foto">
+                    <svg viewBox="0 0 24 24" fill="#cbd5e1" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                    </svg>
+                </div>
+            </div>
+            <div class="profil-bilgiler">
+                <h3>Rana Yanık</h3>
+                <span class="profil-rol">Öğrenci</span>
+            </div>
+            <hr class="profil-ayirici">
+            <div class="profil-bilgiler-listesi">
+                <div class="bilgi-grup">
+                    <span class="bilgi-etiket">Üye No</span>
+                    <span class="bilgi-icerik">#2</span>
+                </div>
+                <div class="bilgi-grup">
+                    <div class="bilgi-etiket">Cinsiyet</div>
+                    <div class="bilgi-icerik">Kadın</div>
+                </div>
+                <div class="bilgi-grup">
+                    <span class="bilgi-etiket">E-mail</span>
+                    <span class="bilgi-icerik">rana@gmail.com</span>
+                </div>
+                <div class="bilgi-grup">
+                    <span class="bilgi-etiket">Telefon No</span>
+                    <span class="bilgi-icerik">5519456612</span>
+                </div>
+                <div class="bilgi-grup">
+                    <div class="bilgi-etiket">TC. Kimlik No</div>
+                    <div class="bilgi-icerik">123*****890</div>
+                </div>
+                <div class="bilgi-grup">
+                    <div class="bilgi-etiket">Doğum Tarihi</div>
+                    <div class="bilgi-icerik">05/12/2006</div>
+                </div>
+                <div class="bilgi-grup">
+                    <div class="bilgi-etiket">Adres</div>
+                    <div class="bilgi-icerik">Karatay Mahallesi 5 No</div>
+                </div>
+                <div class="bilgi-grup">
+                    <div class="bilgi-etiket">Kayıt Tarihi</div>
+                    <div class="bilgi-icerik">17/07/2026</div>
+                </div>
+            </div>
+
+            <!-- Çıkış yap butonu Login Controller'ına yönlendirildi -->
+            <a href="/Login" class="cikis-buton">Çıkış Yap</a>
+
+        </div>
+
+        <!-- ORTA PANEL: GEÇMİŞ VE İSTEK LİSTESİ -->
+        <div class="profil-sag">
+            <div class="tablo-ust-alan">
+                <h4> Ödünç Alma Geçmişi</h4>
+            </div>
+            <div class="tablo-kapsayici">
+                <table class="gecmis-tablo">
+                    <thead>
+                        <tr>
+                            <th>ISBN</th>
+                            <th>Kitap Adı</th>
+                            <th>Alış Tarihi</th>
+                            <th>İade Tarihi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>978-4-0268-8766-3</td>
+                            <td>1984</td>
+                            <td>10.06.2026</td>
+                            <td>24.06.2026</td>
+                        </tr>
+                        <tr>
+                            <td>978-4-9802-1318-4</td>
+                            <td>Simyacı</td>
+                            <td>15.04.2026</td>
+                            <td>29.04.2026</td>
+                        </tr>
+                        <tr>
+                            <td>978-1-7323-8121-7</td>
+                            <td>Kozmos</td>
+                            <td>01.03.2026</td>
+                            <td>09.03.2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="istek-listesi-konteyner" style="margin-top: 35px; border-top: 1px solid #f1f5f9; padding-top: 20px; font-family: Arial, Helvetica, sans-serif;">
+                <h3 style="font-size: 20px; font-weight: bold; color: #0f172a; margin-bottom: 20px; margin-left: 20px; font-family: Arial, Helvetica, sans-serif;">İstek Listesi</h3>
+
+                <div class="tablo-sarmal">
+                    <table class="gecmis-tablo">
+                        <thead>
+                            <tr>
+                                <th>KİTAP ADI</th>
+                                <th>YAZAR</th>
+                                <th>KATEGORİ</th>
+                                <th>İŞLEM</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Clean Code</td>
+                                <td>Robert C. Martin</td>
+                                <td>Yazılım / Mühendislik</td>
+                                <td><button class="istek-sil-btn" title="Listeden Çıkar">Sil</button></td>
+                            </tr>
+                            <tr>
+                                <td>Suç ve Ceza</td>
+                                <td>Fyodor Dostoyevski</td>
+                                <td>Dünya Klasikleri</td>
+                                <td><button class="istek-sil-btn" title="Listeden Çıkar">Sil</button></td>
+                            </tr>
+                            <tr>
+                                <td>Nutuk</td>
+                                <td>Mustafa Kemal Atatürk</td>
+                                <td>Tarih</td>
+                                <td><button class="istek-sil-btn" title="Listeden Çıkar">Sil</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="istek-ekle-container">
+                <!-- Kitap Ekle sayfasına yönlendirildi -->
+                <a href="/Kitap/Ekle" class="istek-ekle-btn" style="text-decoration:none; display:inline-block;">+ Yeni Kitap Ekle</a>
+            </div>
+        </div>
+
+        <!-- SAĞ PANEL: TAKVİM VE NOTLAR -->
+        <div class="profil-en-sag">
+            <div class="profil-sag-bos-cerceve">
+                <div class="takvim-kutusu">
+                    <div class="takvim-baslik">
+                        <h4>Temmuz 2026</h4>
+                        <div class="takvim-oklar">
+                            <button class="takvim-ok-btn" type="button" title="Önceki Ay">&lt;</button>
+                            <button class="takvim-ok-btn" type="button" title="Sonraki Ay">&gt;</button>
+                        </div>
+                    </div>
+
+                    <div class="takvim-gunler-etiket">
+                        <span>Pt</span><span>Sa</span><span>Ça</span><span>Pe</span><span>Cu</span><span>Ct</span><span>Pz</span>
+                    </div>
+
+                    <div class="takvim-gunler">
+                        <span class="bos-gun">29</span>
+                        <span class="bos-gun">30</span>
+                        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                        <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+                        <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+                        <span>20</span><span class="bugun">21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+                        <span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
+                        <span class="bos-gun">1</span>
+                        <span class="bos-gun">2</span>
+                    </div>
+                </div>
+
+                <div class="notlar-kutusu">
+                    <h4>Kişisel Notlarım</h4>
+                    <textarea placeholder="Kitap alıntılarını veya çalışma notlarını buraya yazın.."></textarea>
+                    <button class="not-kaydet-btn">Notu Kaydet</button>
+                    <div class="gecmis-notlar-listesi">
+                        <h5 class="gecmis-notlar-baslik">Geçmiş Notlar & Alıntılar</h5>
+
+                        <div class="not-kart alinti-kart">
+                            <p class="not-metin">"Bilinçleninceye kadar asla baş kaldıramayacaklar, baş kaldırmazlarsa da asla bilinçlenemeyecekler."</p>
+                            <span class="not-kaynak">📚 1984 - George Orwell</span>
+                        </div>
+
+                        <div class="not-kart alinti-kart">
+                            <p class="not-metin">"Bir şeyi gerçekten istediğin zaman, arzunu gerçekleştirmeni sağlamak için bütün evren iş birliği yapar."</p>
+                            <span class="not-kaynak">📚 Simyacı - Paulo Coelho</span>
+                        </div>
+
+                        <div class="not-kart ders-kart">
+                            <p class="not-metin">Yapay Zeka Etiği dersindeki essay ödevi için: Büyük dil modellerinde (LLM) halüsinasyon probleminin teknik nedenlerini ve bilgi doğruluğunu artırma yöntemlerini araştır.</p>
+                            <span class="not-kaynak">📌 Proje Notu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

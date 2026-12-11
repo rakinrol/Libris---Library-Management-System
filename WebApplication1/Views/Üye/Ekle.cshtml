@@ -1,0 +1,80 @@
+﻿<div class="form-kutusu" style="background-color: #ffffff; color: black; padding: 20px; border-radius: 9px; margin-top: 20px; max-width: 1000px; margin: 40px auto; font-family: Arial, Helvetica, sans-serif; display: flow-root;">
+
+    <!-- MVC Action yönlendirmesi eklendi -->
+    <form action="/Üye/Ekle" method="post">
+        <h2>Üye Ekle</h2>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="uyeno">Üye No</label>
+                <input type="text" id="uyeno" name="uyeno" placeholder="Üye No.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="cinsiyet">Cinsiyet</label>
+                <select id="cinsiyet" name="cinsiyet" required>
+                    <option value="K">K</option>
+                    <option value="E">E</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="ad">Ad</label>
+                <input type="text" id="ad" name="ad" placeholder="Ad.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="soyad">Soyad</label>
+                <input type="text" id="soyad" name="soyad" placeholder="Soyad.." required>
+            </div>
+        </div>
+
+        <label for="tc">TC</label>
+        <input type="text" id="tc" name="tc" placeholder="TC.." required>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="dogumtarihi">Doğum Tarihi</label>
+                <input type="date" id="dogumtarihi" name="dogumtarihi" required>
+            </div>
+            <div class="form-sutun">
+                <label for="dogumyeri">Doğum Yeri</label>
+                <input type="text" id="dogumyeri" name="dogumyeri" placeholder="Doğum Yeri.." required>
+            </div>
+        </div>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="meslek">Meslek</label>
+                <input type="text" id="meslek" name="meslek" placeholder="Meslek.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="mail">Mail</label>
+                <input type="text" id="mail" name="mail" placeholder="Mail.." required>
+            </div>
+        </div>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="telefon">Telefon</label>
+                <input type="text" id="telefon" name="telefon" placeholder="Telefon.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="adres">Adres</label>
+                <input type="text" id="adres" name="adres" placeholder="Adres.." required>
+            </div>
+        </div>
+
+        <div class="tarih-satiri">
+            <div class="tarih-sutun">
+                <label for="kayıt-tarihi">Kayıt Tarihi</label>
+                <input type="date" id="kayıt-tarihi" name="kayıt-tarihi" required>
+            </div>
+        </div>
+
+        <input type="submit" value="Ekle" style="border-radius: 20px; width: 200px; float: left;">
+
+        <!-- MVC Listeye Dönüş Linki -->
+        <a href="/Üye" class="geri-link" style="color: #555; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; float: right; margin-top: 20px;">← Listeye Geri Dön</a>
+    </form>
+</div>

@@ -1,0 +1,78 @@
+﻿<div class="form-kutusu" style="background-color: #ffffff; color: black; padding: 20px; border-radius: 9px; margin-top: 20px; max-width: 1000px; margin: 40px auto; font-family: Arial, Helvetica, sans-serif; display: flow-root;">
+
+    <form action="/Kitap/Ekle" method="post">
+        <h2>Kitap Ekle</h2>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="fname">Ad</label>
+                <input type="text" id="fname" name="ad" placeholder="Ad.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="lname">Soyad</label>
+                <input type="text" id="lname" name="soyad" placeholder="Soyad.." required>
+            </div>
+        </div>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="isbn">ISBN</label>
+                <input type="text" id="isbn" name="isbn" placeholder="ISBN.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="barkodno">Barkod No</label>
+                <input type="text" id="barkodno" name="barkodno" placeholder="Barkod No.." required>
+            </div>
+        </div>
+
+        <label for="kitapadi">Kitap Adı</label>
+        <input type="text" id="kitapadi" name="kitapad" placeholder="Kitap Adı.." required>
+
+        <div class="form-satir">
+            <div class="form-sutun">
+                <label for="yayinevi">Yayınevi</label>
+                <input type="text" id="yayinevi" name="yayinevi" placeholder="Yayınevi.." required>
+            </div>
+            <div class="form-sutun">
+                <label for="sayfasayisi">Sayfa Sayısı</label>
+                <input type="text" id="sayfasayisi" name="sayfasayisi" placeholder="Sayfa Sayısı.." required>
+            </div>
+        </div>
+
+        <label for="tür">Tür</label>
+        <select id="tür" name="tür" required>
+            <option value="akademik">Akademik / Ders Kitabı</option>
+            <option value="bilimkurgu">Bilim Kurgu</option>
+            <option value="biyografi">Biyografi / Anı</option>
+            <option value="felsefe">Felsefe</option>
+            <option value="hikaye">Hikaye</option>
+            <option value="kişiselgelişim">Kişisel Gelişim</option>
+            <option value="korku">Korku</option>
+            <option value="masal">Masal</option>
+            <option value="polisiye">Polisiye</option>
+            <option value="psikoloji">Psikoloji</option>
+            <option value="roman">Roman</option>
+            <option value="sanat">Sanat / Mimarlık</option>
+            <option value="şiir">Şiir</option>
+            <option value="tarih">Tarih</option>
+            <option value="türkklasikleri">Türk Klasikleri</option>
+            <option value="yemek">Yemek</option>
+        </select>
+
+        <div class="tarih-satiri">
+            <div class="tarih-sutun">
+                <label for="alma-tarihi">Ödünç Alma Tarihi</label>
+                <input type="date" id="alma-tarihi" name="oduncalma" required>
+            </div>
+            <div class="tarih-sutun">
+                <label for="verme-tarihi">Ödünç Verme Tarihi</label>
+                <input type="date" id="verme-tarihi" name="oduncverme" required>
+            </div>
+        </div>
+
+        <input type="submit" value="Ekle" style="border-radius: 20px; width: 200px; float: left;">
+
+        
+        <a href="/Kitap" class="geri-link" style="color: #555; text-decoration: none; font-family: Arial, sans-serif; font-size: 14px; float: right; margin-top: 20px;">← Listeye Geri Dön</a>
+    </form>
+</div>

@@ -1,0 +1,69 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libris</title>
+
+    <link rel="stylesheet" href="~/login.css">
+</head>
+<body>
+
+    <div class="ekran-bolucu">
+        <div class="sol-alan">
+            <div class="logo-kapsayici">
+                <img src="~/header logo-Photoroom.png" alt="logo" class="sistem-logo">
+            </div>
+        </div>
+
+        <div class="sag-alan">
+           
+            <div class="form-kutusu-login" style="background-color: #ffffff; color: black; padding: 30px; border-radius: 16px; max-width: 420px; margin: 40px auto; text-align: left; height: auto;">
+                <h1 style="margin-top: 0; margin-bottom: 20px;">Hoş Geldiniz</h1>
+
+               
+                @if (ViewBag.HataMesaji != null)
+                {
+                    <div style="background-color: #fef2f2; border: 1px solid #fecaca; color: #dc2626; padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; font-size: 14px; font-family: Arial, sans-serif; display: flex; align-items: center; gap: 8px;">
+                        
+                        <span>@ViewBag.HataMesaji</span>
+                    </div>
+                }
+
+                <div class="login-ust-alan">
+                    <form action="/Login" method="post">
+                        <div class="form-grup">
+                            <label for="email">E-mail *</label>
+                            <input type="text" id="email" name="email" placeholder="E-mail.." required>
+                        </div>
+                        <div class="form-grup">
+                            <label for="sifre">Şifre *</label>
+                            <input type="password" id="sifre" name="sifre" placeholder="Şifre.." required>
+
+                            <div class="form-secenekleri">
+                                <label class="beni-hatirla">
+                                    <input type="checkbox" id="rememberMe">
+                                    <span>Beni Hatırla</span>
+                                </label>
+                            </div>
+                            <div class="sifremi-unuttum">
+                                <a href="#sifre-sifirla" class="sifre-link">Şifremi Unuttum</a>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="giris-buton" style="margin-top: 15px;">Giriş Yap</button>
+
+                        <div class="kayit-ol-alani" style="margin-top: 20px; text-align: center;">
+                            Hesabınız yok mu? <a href="#" class="kayit-ol-link">Kayıt Ol</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

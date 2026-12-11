@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libris - Kütüphane Yönetim Sistemi</title>
+
+    <link rel="icon" type="image/png" href="~/header logo-Photoroom.png">
+    <link rel="stylesheet" href="~/style.css">
+    <link rel="stylesheet" href="~/login.css">
+</head>
+<body>
+
+    <ul style="font-family: Arial, Helvetica, sans-serif;">
+        <li class="sol-menu">
+            <a href="/Kitap" class="logo-link">
+                <img src="~/header logo.png" alt="logo" class="menu-logo">
+                Libris
+            </a>
+        </li>
+        <li><a href="/Profil">Profil</a></li>
+        <li><a href="/Şikayet">Şikayet</a></li>
+        <li><a href="#bildirim">Bildirimler</a></li>
+        <li><a href="/Üye">Üyeler</a></li>
+        <li><a href="/Kitap">Kitap Envanteri</a></li>
+    </ul>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-icerik">
+            <div class="footer-sol">
+                <span>&copy; 2026 Libris</span>
+            </div>
+            <div class="footer-sag">
+                <a href="#kullanim">Kullanım Şartları</a>
+                <a href="#gizlilik">Gizlilik Politikası</a>
+                <a href="#lisans">Lisans</a>
+                <a href="#destek">Destek</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
